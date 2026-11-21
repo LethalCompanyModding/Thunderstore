@@ -16,7 +16,7 @@ Our community is built on collaboration, respect, and a shared love for making L
 
 ## 2. Content & Link Standards
 
-We have zero tolerance for hate speech, discrimination against any identifiable group, or the promotion of violence and genocide. This standard applies to everything you share:
+We have zero tolerance for hate speech, discrimination or the promotion of violence against any identifiable group. This standard applies to everything you share:
 
 - **Mod Content:** Your package titles, descriptions, and in-game content must be free of hateful material.
 - **External Links:** Any spaces you link to—such as social media, Discord servers, or personal websites—must also be free of bigotry and properly moderated. Linking to extremist sites, hateful social media profiles, or unmoderated spaces that permit this behavior is a violation of our community standards.
