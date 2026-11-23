@@ -24,12 +24,14 @@ We have zero tolerance for hate speech, discrimination or the promotion of viole
 
 ## 3. Modding & Upload Etiquette
 
-To keep Thunderstore functional and safe for everyone, all uploaded packages must adhere to the following technical guidelines:
+To keep Thunderstore functional and safe for everyone, all uploaded packages must adhere to the following guidelines:
 
 - **Do no harm:** Mod should generally not intentionally crash the game, corrupt save files, or damage a user's computer. Under most circumstances do not manipulate other mod's files or files outside of your plugin's or the game's specific directories. Examples:
-  - A mod named "Crashes your game when you die" crashing the game when the player dies would generally be expected and allowed.
-  - A mod called "Dave's cool plant expansion" crashing the game if the user has a specific username or system locale would not be expected and removed for violating this rule.
-- **Respect other creators:** Do not purposefully introduce incompatibilities or sabotage another author's work at runtime.
+  - A mod named `Crashes your game when you die` crashing the game when the player dies would generally be expected and allowed.
+  - A mod called `Dave's Cool Plant Expansion` crashing the game if the user has a specific username or system locale would not be expected and removed for violating this rule.
+- **Respect other creators:** In general, do not purposefully introduce incompatibilities or sabotage another author's work at runtime.
+  - A mod named `DCPE Sound Fixer` that disables some functionality from the original `Dave's Cool Plant Expansion` while hooking into the new audio system of a game update to fix sound issues would be expected and acceptable.
+  - A mod called `Wonderful Windmill Pack` that adds wonderful windmills but also unpatches Dave's Cool Plant Expansion because the author thinks Dave is jerk would not be expected nor permitted, even if disclosed in the readme under a section titled `Dave is a Jerk and I hate his mods`.
 - **Be clear and honest:** Make sure your mod's name, icon, and description accurately reflect what it does. Do not misrepresent your package or re-upload existing mods under fake names to trick users.
 - **Open libraries:** New mods intended to be used as libraries for other creators must use a permissive license to remain listed.
 
