@@ -1,11 +1,9 @@
-# This Repo is a Website
+# Lethal Company Modding
 
-Click [Here](https://lethalcompanymodding.github.io/Thunderstore/) to view it in your browser
+This repo contains documents relating to the Lethal Company Modding server and Thunderstore Community
 
-## Licenses
+For guides pertaining to modding please see [Lethal Modding Wiki](https://lethal.wiki/) and for uploading and other Thunderstore help please see [Thunderstore Wiki](https://wiki.thunderstore.io/)
 
-All content produced by Lethal Company Modding for this site is licensed under the [CC-0 license](LICENSE)
+## Document Index
 
-All content produced by JustTheDocs as part of the JustTheDocs Template files are licensed under the [MIT license](LICENSE-THIRDPARTY-JUSTTHEDOCS)
-
-All content produced by or adapted from [ChooseAlicense](https://choosealicense.com/) are distributed under the [Creative Commons Attribution 3.0 Unported License.](https://creativecommons.org/licenses/by/3.0/)
+- [Code of Conduct](Code-Of-Conduct.md)
